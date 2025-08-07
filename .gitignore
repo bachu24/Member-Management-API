@@ -1,0 +1,10 @@
+node_modules/
+package-lock.json
+
+members.db
+
+.DS_Store
+Thumbs.db
+
+*.log
+npm-debug.log*
